@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner - Your Personal Academic Mentor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Left Section: Branding and Illustration -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <!-- Brand Header -->
+                <div class="brand-header">
+                    <h1 class="brand-title">Study Planner</h1>
+                    <p class="brand-description">Your personal mentor for a calm and organized academic journey.</p>
+                </div>
+
+                <!-- Hero Illustration -->
+                <div class="illustration-wrapper">
+                    <img 
+                        src="https://www.figma.com/api/mcp/asset/04c0d05c-5103-488c-b088-bf65f41a6663" 
+                        alt="Welcoming study environment with desk and laptop"
+                        class="hero-illustration"
+                    >
+                    <div class="illustration-gradient"></div>
+                </div>
+
+                <!-- Feature Badges -->
+                <div class="features-container">
+                    <div class="feature-badge">
+                        <img 
+                            src="https://www.figma.com/api/mcp/asset/5322e0ba-8edb-48ab-a617-ce8ae9aa0e31" 
+                            alt="Track Tasks icon"
+                            class="feature-icon"
+                        >
+                        <span class="feature-text">Track Tasks</span>
+                    </div>
+                    <div class="feature-badge">
+                        <img 
+                            src="https://www.figma.com/api/mcp/asset/db498127-9a75-4f9c-99a8-44da65cc76ef" 
+                            alt="Focus Sessions icon"
+                            class="feature-icon"
+                        >
+                        <span class="feature-text">Focus Sessions</span>
+                    </div>
+                    <div class="feature-badge">
+                        <img 
+                            src="https://www.figma.com/api/mcp/asset/32e896ac-7f11-44bb-b112-02dc12931354" 
+                            alt="Track Progress icon"
+                            class="feature-icon"
+                        >
+                        <span class="feature-text">Track Progress</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Section: Login Card -->
+        <section class="auth-section">
+            <!-- Main Login Card -->
+            <div class="auth-card">
+                <div class="status-strip"></div>
+
+                <!-- Heading -->
+                <div class="auth-header">
+                    <h2 class="auth-title">Welcome Back</h2>
+                    <p class="auth-subtitle">Ready to tackle your goals today?</p>
+                </div>
+
+                <!-- Social Sign-in Buttons -->
+                <div class="social-signin">
+                    <button class="social-button google-button" aria-label="Sign in with Google">
+                        <img 
+                            src="https://www.figma.com/api/mcp/asset/6cdaab99-b5c1-4057-9a91-96702a6d793f" 
+                            alt="Google logo"
+                            class="social-icon"
+                        >
+                        <span>Google</span>
+                    </button>
+                    <button class="social-button apple-button" aria-label="Sign in with Apple">
+                        <img 
+                            src="https://www.figma.com/api/mcp/asset/434064f6-3edd-4f85-a375-232226a1469a" 
+                            alt="Apple logo"
+                            class="social-icon"
+                        >
+                        <span>Apple</span>
+                    </button>
+                </div>
+
+                <!-- Divider -->
+                <div class="divider-container">
+                    <div class="divider"></div>
+                    <span class="divider-text">OR EMAIL</span>
+                    <div class="divider"></div>
+                </div>
+
+                <!-- Login Form -->
+                <form class="login-form" id="loginForm">
+                    <!-- Email Input -->
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <div class="input-wrapper">
+                            <img 
+                                src="https://www.figma.com/api/mcp/asset/cecd576d-66d4-4ba6-be87-80192f7e8e74" 
+                                alt="Email icon"
+                                class="input-icon"
+                            >
+                            <input 
+                                type="email" 
+                                id="email"
+                                class="form-input" 
+                                placeholder="student@university.edu"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Password Input -->
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <div class="input-wrapper">
+                            <img 
+                                src="https://www.figma.com/api/mcp/asset/eb23b64c-6fc1-490e-922e-839041fb18df" 
+                                alt="Password icon"
+                                class="input-icon"
+                            >
+                            <input 
+                                type="password" 
+                                id="password"
+                                class="form-input" 
+                                placeholder="••••••••"
+                                required
+                            >
+                            <button 
+                                type="button" 
+                                class="toggle-password" 
+                                aria-label="Toggle password visibility"
+                                title="Toggle password visibility"
+                            >
+                                <img 
+                                    src="https://www.figma.com/api/mcp/asset/6f478f70-d904-4f35-aa12-19e264daa913" 
+                                    alt="Show password icon"
+                                    class="toggle-icon"
+                                >
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Remember Me and Forgot Password -->
+                    <div class="form-footer">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe" class="checkbox-input">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password-link">Forgot password?</a>
+                    </div>
+
+                    <!-- Sign In Button -->
+                    <button type="submit" class="sign-in-button">Sign In</button>
+                </form>
+
+                <!-- Sign Up CTA -->
+                <div class="signup-cta">
+                    <p class="signup-text">New to Study Planner? 
+                        <a href="#" class="signup-link">Create an account</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Motivational Quote -->
+            <div class="motivation-box">
+                <img 
+                    src="https://www.figma.com/api/mcp/asset/4306608c-0b7a-4af2-b7c1-032e7b52d1e7" 
+                    alt="Motivation icon"
+                    class="motivation-icon"
+                >
+                <p class="motivation-text">"The secret of getting ahead is getting started." — Mark Twain</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
